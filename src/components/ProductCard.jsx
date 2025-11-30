@@ -22,7 +22,7 @@ const ProductCard = ({ id, name, price, image, description, requiresPrescription
     const [cartBounce, setCartBounce] = useState(false);
 
     const getImageUrl = (imageId, width = null) => {
-        const baseUrl = import.meta.env.VITE_API_URL || 'http://localhost:4002';
+        const baseUrl = import.meta.env.VITE_API_URL;
         return width ? `${baseUrl}/images/${imageId}?w=${width}` : `${baseUrl}/images/${imageId}`;
     };
     

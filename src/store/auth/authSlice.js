@@ -1,7 +1,7 @@
 import { createSlice, createAsyncThunk } from '@reduxjs/toolkit';
 import { cookieStorage } from '../../lib/cookieStorage';
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:4002';
+const API_URL = import.meta.env.VITE_API_URL;
 
 // Cargar token desde cookies
 const loadTokenFromStorage = () => {

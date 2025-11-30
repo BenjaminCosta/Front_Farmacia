@@ -1,7 +1,7 @@
 import { createApi, fetchBaseQuery } from '@reduxjs/toolkit/query/react';
 
 // Base URL desde variable de entorno (SIN /api al final)
-const baseUrl = import.meta.env.VITE_API_URL || 'http://localhost:4002';
+const baseUrl = import.meta.env.VITE_API_URL;
 
 // Base query con credentials y auth
 const baseQuery = fetchBaseQuery({

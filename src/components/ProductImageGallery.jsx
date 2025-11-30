@@ -13,7 +13,7 @@ const ProductImageGallery = ({ productId, images = [] }) => {
   }, [images]);
 
   const getImageUrl = (imageId, width = null) => {
-    const baseUrl = import.meta.env.VITE_API_URL || 'http://localhost:4002';
+    const baseUrl = import.meta.env.VITE_API_URL;
     if (width) {
       return `${baseUrl}/images/${imageId}?w=${width}`;
     }
